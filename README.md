@@ -1,7 +1,9 @@
+
 # Hotel Reservation System (Java + JDBC + MySQL)
 
 A console-based hotel reservation system built using **Java, JDBC, and MySQL**.
 This project allows users to manage hotel room bookings through a menu-driven interface.
+
 
 ## Features
 
@@ -19,11 +21,33 @@ This project allows users to manage hotel room bookings through a menu-driven in
 * JDBC
 * MySQL
 
+
 ## Database Setup
 
 1. Open MySQL.
 2. Run the file `hotel_reservation_db.sql`.
 3. Update database credentials in `DBConnection.java`.
+
+## MySQL JDBC Driver Setup
+
+This project requires the **MySQL Connector/J (JDBC driver)**.
+
+Download it from:
+https://dev.mysql.com/downloads/connector/j/
+
+After downloading:
+
+1. Extract the zip file.
+2. Locate the file:
+```
+mysql-connector-j-x.x.x.jar
+```
+
+3. Add the JAR file to your project libraries.
+
+### Eclipse
+
+Right click project → Build Path → Add External JARs → Select the driver.
 
 ## How to Run
 
